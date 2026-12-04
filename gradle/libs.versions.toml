@@ -1,0 +1,60 @@
+[versions]
+agp = "9.5.3"
+appcompat = "1.8.0"
+audienceNetworkSdk = "6.22.1"
+biometric = "1.4.0"
+constraintlayout = "2.2.2"
+espressoCore = "3.7.0"
+firebaseBom = "35.2.0"
+googleFirebaseCrashlytics = "3.0.8"
+googleGmsGoogleServices = "4.6.0"
+junit = "4.13.2"
+junitVersion = "1.3.0"
+lifecycleExtensions = "2.2.0"
+lottie = "6.7.1"
+material = "1.14.0"
+materialTapTargetPrompt = "3.3.2"
+navigation = "2.10.2"
+navigationSafeargs = "2.10.2"
+pinview = "1.4.4"
+play = "2.1.0"
+playServicesAds = "25.5.0"
+preferenceKtx = "1.2.1"
+room = "2.8.5"
+rxandroid = "3.0.2"
+rxjava = "3.1.12"
+
+[libraries]
+app-update = { group = "com.google.android.play", name = "app-update", version.ref = "play" }
+app-update-ktx = { group = "com.google.android.play", name = "app-update-ktx", version.ref = "play" }
+appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+audience-network-sdk = { group = "com.facebook.android", name = "audience-network-sdk", version.ref = "audienceNetworkSdk" }
+biometric = { group = "androidx.biometric", name = "biometric", version.ref = "biometric" }
+constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+ext-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+firebase-analytics = { group = "com.google.firebase", name = "firebase-analytics" }
+firebase-bom = { group = "com.google.firebase", name = "firebase-bom", version.ref = "firebaseBom" }
+firebase-crashlytics = { group = "com.google.firebase", name = "firebase-crashlytics" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+lifecycle-extensions1 = { group = "androidx.lifecycle", name = "lifecycle-extensions", version.ref = "lifecycleExtensions" }
+lottie = { group = "com.airbnb.android", name = "lottie", version.ref = "lottie" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+material-tap-target-prompt = { group = "uk.co.samuelwall", name = "material-tap-target-prompt", version.ref = "materialTapTargetPrompt" }
+navigation-fragment-ktx = { group = "androidx.navigation", name = "navigation-fragment-ktx", version.ref = "navigation" }
+navigation-ui-ktx = { group = "androidx.navigation", name = "navigation-ui-ktx", version.ref = "navigation" }
+pinview = { group = "io.github.chaosleung", name = "pinview", version.ref = "pinview" }
+play-services-ads = { group = "com.google.android.gms", name = "play-services-ads", version.ref = "playServicesAds" }
+preference-ktx = { group = "androidx.preference", name = "preference-ktx", version.ref = "preferenceKtx" }
+room-compiler = { group = "androidx.room", name = "room-compiler", version.ref = "room" }
+room-runtime = { group = "androidx.room", name = "room-runtime", version.ref = "room" }
+room-rxjava3 = { group = "androidx.room", name = "room-rxjava3", version.ref = "room" }
+rxandroid = { group = "io.reactivex.rxjava3", name = "rxandroid", version.ref = "rxandroid" }
+rxjava = { group = "io.reactivex.rxjava3", name = "rxjava", version.ref = "rxjava" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+android-library = { id = "com.android.library", version.ref = "agp" }
+google-firebase-crashlytics = { id = "com.google.firebase.crashlytics", version.ref = "googleFirebaseCrashlytics" }
+google-gms-google-services = { id = "com.google.gms.google-services", version.ref = "googleGmsGoogleServices" }
+navigation-safeargs = { id = "androidx.navigation.safeargs", version.ref = "navigationSafeargs" }
