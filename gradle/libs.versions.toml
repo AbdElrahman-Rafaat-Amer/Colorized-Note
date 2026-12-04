@@ -23,6 +23,7 @@ preferenceKtx = "1.2.1"
 room = "2.8.5"
 rxandroid = "3.0.2"
 rxjava = "3.1.12"
+flexbox = "3.0.0"
 
 [libraries]
 app-update = { group = "com.google.android.play", name = "app-update", version.ref = "play" }
@@ -36,6 +37,7 @@ ext-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitV
 firebase-analytics = { group = "com.google.firebase", name = "firebase-analytics" }
 firebase-bom = { group = "com.google.firebase", name = "firebase-bom", version.ref = "firebaseBom" }
 firebase-crashlytics = { group = "com.google.firebase", name = "firebase-crashlytics" }
+flexbox = { module = "com.google.android.flexbox:flexbox", version.ref = "flexbox" }
 junit = { group = "junit", name = "junit", version.ref = "junit" }
 lifecycle-extensions1 = { group = "androidx.lifecycle", name = "lifecycle-extensions", version.ref = "lifecycleExtensions" }
 lottie = { group = "com.airbnb.android", name = "lottie", version.ref = "lottie" }
