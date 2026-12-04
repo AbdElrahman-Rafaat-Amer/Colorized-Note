@@ -61,6 +61,26 @@ public class Repository implements RepositoryInterface {
     }
 
     @Override
+    public void savePassword(Passwords password) {
+        localSource.savePassword(password);
+    }
+
+    @Override
+    public List<Passwords> getAllPasswords() {
+        return localSource.getAllPasswords();
+    }
+
+    @Override
+    public Single<Integer> updatePassword(Passwords password) {
+        return localSource.updatePassword(password);
+    }
+
+    @Override
+    public Single<Integer> deletePassword(int id) {
+        return localSource.deletePassword(id);
+    }
+
+    @Override
     public boolean isBiometricEnabled() {
         return getBoolean("IS_BIOMETRIC_ENABLED");
     }
@@ -69,6 +89,49 @@ public class Repository implements RepositoryInterface {
     public int getTheme() {
         String themeMode = getString("THEME_MODE", "-1");
         return Integer.parseInt(themeMode);
+    }
+
+    @Override
+    public void savePasswordAndHint(String password, String hint) {
+        setString("PASSWORD", password);
+        setString("HINT", hint);
+    }
+
+    @Override
+    public Pair<String, String> getPasswordAndHint() {
+        String password = getString("PASSWORD");
+        String hint = getString("HINT");
+        return new Pair<>(password, hint);
+    }
+
+    @Override
+    public PasswordsTime getPasswordsTime() {
+        String value = getString("PASSWORDS_TIME", "0");
+        PasswordsTime passwordsTime = PasswordsTime.fromValue(value);
+        if (passwordsTime == null) {
+            passwordsTime = PasswordsTime.ONCE_PER_APP;
+        }
+        return passwordsTime;
+    }
+
+    @Override
+    public long getLastTimePasswordsScreenOpened() {
+        return getLong("LAST_TIME_PASSWORDS_SCREEN_OPENED", 0);
+    }
+
+    @Override
+    public void saveLastTimePasswordsScreenOpened(long currentTime) {
+        setLong("LAST_TIME_PASSWORDS_SCREEN_OPENED", currentTime);
+    }
+
+    @Override
+    public int getTimeToOpenPasswordsScreen() {
+        return getInt("TIME_TO_OPEN_PASSWORDS_SCREEN", 0);
+    }
+
+    @Override
+    public void saveTimeToOpenPasswordsScreen(int timeInMinutes) {
+        setInt("TIME_TO_OPEN_PASSWORDS_SCREEN", timeInMinutes);
     }
 
     @Override
@@ -97,5 +160,35 @@ public class Repository implements RepositoryInterface {
 
     private String getString(String key, String defValue) {
         return dfaultSharedPreferences.getString(key, defValue);
+    }
+
+    private String getString(String key) {
+        return dfaultSharedPreferences.getString(key, "");
+    }
+
+    private void setString(String key, String value) {
+        SharedPreferences.Editor editor = dfaultSharedPreferences.edit();
+        editor.putString(key, value);
+        editor.apply();
+    }
+
+    private int getInt(String key, int defValue) {
+        return dfaultSharedPreferences.getInt(key, defValue);
+    }
+
+    private void setInt(String key, int value) {
+        SharedPreferences.Editor editor = dfaultSharedPreferences.edit();
+        editor.putInt(key, value);
+        editor.apply();
+    }
+
+    private long getLong(String key, long defValue) {
+        return dfaultSharedPreferences.getLong(key, defValue);
+    }
+
+    private void setLong(String key, long value) {
+        SharedPreferences.Editor editor = dfaultSharedPreferences.edit();
+        editor.putLong(key, value);
+        editor.apply();
     }
 }

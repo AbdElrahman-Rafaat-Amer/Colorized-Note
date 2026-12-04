@@ -97,4 +97,6 @@ dependencies {
     implementation libs.rxandroid
     implementation libs.rxjava
 
+    //Flexible layout
+    implementation (libs.flexbox)
 }
