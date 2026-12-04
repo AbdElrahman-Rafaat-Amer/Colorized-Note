@@ -8,6 +8,8 @@ import android.text.Spannable;
 import android.text.style.ImageSpan;
 import android.widget.EditText;
 
+import com.abdelrahman.rafaat.notesapp.R;
+
 import java.util.Locale;
 
 public class Utils {
@@ -42,9 +44,5 @@ public class Utils {
         String language = Locale.getDefault().getDisplayName();
         int directionality = Character.getDirectionality(language.charAt(0));
         return directionality == Character.DIRECTIONALITY_RIGHT_TO_LEFT || directionality == Character.DIRECTIONALITY_RIGHT_TO_LEFT_ARABIC;
-    }
-
-    public static long convertMinutesToMilliseconds(int minutes) {
-        return minutes * 60 * 1000;
     }
 }

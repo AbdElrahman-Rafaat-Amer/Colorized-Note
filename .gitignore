@@ -1,37 +1,22 @@
-# Keystore files
-*.jks
-*.keystore
-keystore.properties
-keystore_base64.txt
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+app/src/main/res/values/ads_ids.xml
 app/upload_certificate.pem
 
-# Google Services (e.g. APIs or Firebase)
-google-services.json
-app/src/main/res/values/ads_ids.xml
-
-# Android Studio local configuration
-.idea/
-*.iml
-misc.xml
-deploymentTargetDropDown.xml
-render.experimental.xml
-captures/
-.externalNativeBuild/
-.cxx/
-output-metadata.json
-
-# Build outputs
-build/
-app/build/
-*.apk
-*.aab
-*.dex
-
-# Gradle cache
+# Gradle files
 .gradle/
-
-# System files
-.DS_Store
+build/
 
 # Local configuration file (sdk path, etc)
 local.properties
@@ -39,6 +24,29 @@ local.properties
 # Log/OS Files
 *.log
 
+# Android Studio generated files and folders
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+output.json
+
+# IntelliJ
+*.iml
+.idea/
+misc.xml
+deploymentTargetDropDown.xml
+render.experimental.xml
+
+# Keystore files
+*.jks
+*.keystore
+
+# Google Services (e.g. APIs or Firebase)
+google-services.json
+
 # Android Profiling
 *.hprof
-.hotswan/
+app/release/output-metadata.json
+.idea/gradle.xml
+.idea/misc.xml

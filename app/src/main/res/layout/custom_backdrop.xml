@@ -6,16 +6,16 @@
         android:id="@+id/allNotesButton"
         style="@style/Widget.Notes.Button.AppCompatButton"
         android:drawableStart="@drawable/ic_note"
-        android:text="@string/main"
-        tools:background="@color/color1" />
+        android:text="@string/all_notes"
+        tools:background="@color/purple_200" />
 
     <androidx.appcompat.widget.AppCompatButton
-        android:id="@+id/favoritesNotesButton"
+        android:id="@+id/pinnedNotesButton"
         style="@style/Widget.Notes.Button.AppCompatButton"
-        android:drawableStart="@drawable/ic_favorite"
-        android:text="@string/favorites"
+        android:drawableStart="@drawable/ic_pin"
+        android:text="@string/pinned_note"
         tools:background="@color/color2"
-        tools:layout_marginVertical="70dp" />
+        tools:layout_marginVertical="90dp" />
 
     <androidx.appcompat.widget.AppCompatButton
         android:id="@+id/archivedNotesButton"
@@ -23,16 +23,8 @@
         android:drawableStart="@drawable/ic_archive"
         android:drawableTint="@color/mainColor"
         android:text="@string/archived"
-        tools:background="@color/color3"
-        tools:layout_marginVertical="120dp" />
-
-    <androidx.appcompat.widget.AppCompatButton
-        android:id="@+id/passwordsButton"
-        style="@style/Widget.Notes.Button.AppCompatButton"
-        android:drawableStart="@drawable/ic_lock_green"
-        android:text="@string/passwords"
-        tools:background="@color/color4"
-        tools:layout_marginVertical="170dp" />
+        tools:background="@color/red"
+        tools:layout_marginVertical="150dp" />
 
     <androidx.appcompat.widget.AppCompatButton
         android:id="@+id/settingButton"
@@ -41,14 +33,14 @@
         android:drawableTint="@color/mainColor"
         android:text="@string/setting"
         tools:background="@color/red"
-        tools:layout_marginVertical="220dp" />
+        tools:layout_marginVertical="210dp" />
 
     <androidx.appcompat.widget.AppCompatButton
         android:id="@+id/contactUsButton"
         style="@style/Widget.Notes.Button.AppCompatButton"
         android:drawableStart="@drawable/ic_contact_us"
         android:text="@string/contact_us"
-        tools:background="@color/color5"
+        tools:background="@color/red"
         tools:layout_marginVertical="270dp" />
 
     <androidx.appcompat.widget.AppCompatButton
@@ -56,6 +48,6 @@
         style="@style/Widget.Notes.Button.AppCompatButton"
         android:drawableStart="@drawable/ic_google_play"
         android:text="@string/our_apps"
-        tools:background="@color/color6"
-        tools:layout_marginVertical="320dp" />
+        tools:background="@color/red"
+        tools:layout_marginVertical="330dp" />
 </merge>

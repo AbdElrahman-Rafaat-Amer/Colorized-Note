@@ -7,7 +7,6 @@ import androidx.room.Query;
 import androidx.room.Update;
 
 import com.abdelrahman.rafaat.notesapp.model.Note;
-import com.abdelrahman.rafaat.notesapp.model.Passwords;
 
 import java.util.List;
 
@@ -56,23 +55,10 @@ public interface NotesDAO {
     @Query("SELECT * FROM notes WHERE isArchived = 1")
     List<Note> getArchivedNotes();
 
-    @Query("SELECT * FROM notes WHERE isFavorite = 1 And isArchived = 0")
-    List<Note> getFavoritesNotes();
-
     @Update
     Single<Integer> updateNote(Note note);
 
     @Query("DELETE FROM notes where id = :id")
     Single<Integer> deleteNote(int id);
 
-    @Insert(onConflict = OnConflictStrategy.REPLACE)
-    void savePassword(Passwords password);
-
-    @Query("SELECT * FROM passwords ORDER BY id ASC")
-    List<Passwords> getAllPasswords();
-    @Update
-    Single<Integer> updatePassword(Passwords passwords);
-
-    @Query("DELETE FROM passwords where id = :id")
-    Single<Integer> deletePassword(int id);
 }

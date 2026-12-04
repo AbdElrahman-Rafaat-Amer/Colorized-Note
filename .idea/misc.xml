@@ -1,0 +1,111 @@
+<project version="4">
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable-v24/dialog_background.xml" value="0.137" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable-v24/ic_background_button.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable-v24/ic_background_discard_button.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable-v24/ic_background_save_button.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable-v24/ic_color8.xml" value="0.18" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable-v24/ic_delete.xml" value="0.137" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable-v24/ic_launcher_foreground.xml" value="0.137" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable-v24/ic_line.xml" value="0.18" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable-v24/ic_serach_view_background.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/a.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/b.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/bold_svgrepo_com.xml" value="0.164" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/dialog_background.xml" value="0.137" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/font_size_svgrepo_com__1_.xml" value="0.2015" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/gender_background_selector.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/gender_checked_background.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/gender_unchecked_background.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_add_color.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_add_note.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_arrow_back.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_arrow_left.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_arrow_right.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_back_arrow.xml" value="0.137" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_back_arrow_icon.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_baseline_format_align_center_24.xml" value="0.174" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_button_4.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_chevron_left.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_close.xml" value="0.18" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_color1.xml" value="0.18" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_color2.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_color3.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_color4.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_color5.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_color6.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_color7.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_color_back.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_delete.xml" value="0.18" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_done.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_edit.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_icons8_info_128.xml" value="0.137" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_image.xml" value="0.18" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_image_background.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_info_icon.xml" value="0.137" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_launcher_background.xml" value="0.137" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_line.xml" value="0.18" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_lock.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_lock1.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_lock2.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_note.xml" value="0.1915" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_note__1.xml" value="0.1915" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_note_icon.xml" value="0.137" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_palette_white.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_pin.xml" value="0.1915" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_pin1.xml" value="0.1915" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_rafiki.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_save.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_search_view_background.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_text_center.xml" value="0.2015" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_text_font_decrease.xml" value="0.2015" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_text_font_decrease_diactive.xml" value="0.2015" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_text_font_increase.xml" value="0.2015" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_text_font_increase_deactive.xml" value="0.2015" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_text_italic.xml" value="0.2015" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_text_left.xml" value="0.2015" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_text_right.xml" value="0.2015" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_text_underline.xml" value="0.2015" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_unlock.xml" value="0.1915" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_vector.xml" value="0.137" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/ic_visibility.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/radio_flat_regular.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/radio_flat_selected.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/radio_flat_selector.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/sv.xml" value="0.137" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/drawable/yourbuttonbackground.xml" value="0.1795" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/font/poppins_semibold.xml" value="0.2501068832834545" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/font/ubuntu_medium.xml" value="0.2501068832834545" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/layout/activity_add_note.xml" value="0.27447916666666666" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/layout/activity_main.xml" value="0.22660098522167488" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/layout/activity_splash_screen.xml" value="0.27447916666666666" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/layout/activity_tool_tip.xml" value="0.22530996152201796" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/layout/activity_tool_tips.xml" value="0.22530996152201796" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/layout/custom_row_favorite.xml" value="0.27447916666666666" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/layout/custom_row_note.xml" value="0.27447916666666666" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/layout/dialog_layout.xml" value="0.27447916666666666" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/layout/fragment_add_note.xml" value="0.264" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/layout/fragment_edit_note.xml" value="0.27447916666666666" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/layout/fragment_home.xml" value="0.27447916666666666" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/layout/fragment_password.xml" value="0.2" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/layout/fragment_search.xml" value="0.264" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/layout/fragment_show.xml" value="0.2569832402234637" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/layout/no_files_view.xml" value="0.27447916666666666" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/layout/no_notes_view.xml" value="0.27447916666666666" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/layout/note_password.xml" value="0.264" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/menu/main_activity_actions.xml" value="0.22530996152201796" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/menu/options_menu.xml" value="0.22530996152201796" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/menu/popup_menu.xml" value="0.27025641025641023" />
+        <entry key="..\:/Android/projects/MyProjects/NotesApp/app/src/main/res/menu/setting_menu.xml" value="0.27447916666666666" />
+      </map>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_17" default="true" project-jdk-name="jbr-17" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+</project>

@@ -11,13 +11,9 @@ import androidx.lifecycle.MutableLiveData;
 
 import com.abdelrahman.rafaat.notesapp.database.LocalSource;
 import com.abdelrahman.rafaat.notesapp.model.Note;
-import com.abdelrahman.rafaat.notesapp.model.NoteType;
-import com.abdelrahman.rafaat.notesapp.model.Passwords;
-import com.abdelrahman.rafaat.notesapp.model.PasswordsTime;
 import com.abdelrahman.rafaat.notesapp.model.Repository;
 import com.abdelrahman.rafaat.notesapp.model.RepositoryInterface;
 import com.abdelrahman.rafaat.notesapp.model.SortAction;
-import com.abdelrahman.rafaat.notesapp.utils.Utils;
 
 import java.util.List;
 import java.util.Objects;
@@ -36,14 +32,7 @@ public class NoteViewModel extends AndroidViewModel {
     private List<Note> listArchivedNotes;
     private final MutableLiveData<List<Note>> _archivedNotes = new MutableLiveData<>();
     public LiveData<List<Note>> archivedNotes = _archivedNotes;
-
-    private List<Note> listFavoritesNotes;
-    private final MutableLiveData<List<Note>> _favoritesNotes = new MutableLiveData<>();
-    public LiveData<List<Note>> favoritesNotes = _favoritesNotes;
     private Note currentNote;
-
-    private List<Passwords> _passwords;
-    private final MutableLiveData<List<Passwords>> passwords = new MutableLiveData<>();
 
     private SortAction _sortAction = new SortAction();
     private final MutableLiveData<Boolean> _isListView = new MutableLiveData<>();
@@ -51,15 +40,11 @@ public class NoteViewModel extends AndroidViewModel {
 
     private Disposable notesDisposable;
     private Disposable archivedNotesDisposable;
-    private Disposable favoritesNotesDisposable;
     private Disposable updateNotesDisposable;
     private Disposable deleteNotesDisposable;
-    private Disposable passwordsDisposable;
 
-    private NoteType noteType = NoteType.ALL;
+    private boolean isArchivedNotes = false;
     private static final String TAG = "Note_ViewModel_TAG";
-
-    private boolean willShowPassword = true;
 
     public NoteViewModel(@NonNull Application application) {
         super(application);
@@ -77,7 +62,7 @@ public class NoteViewModel extends AndroidViewModel {
     }
 
     public void getAllNotes() {
-        noteType = NoteType.ALL;
+        isArchivedNotes = false;
         notesDisposable = Observable.create(emitter -> {
                     // Simulate data generation or retrieval
                     _notes = repositoryInterface.getAllNotes(_sortAction);
@@ -96,7 +81,7 @@ public class NoteViewModel extends AndroidViewModel {
     }
 
     public void getArchivedNotes() {
-        noteType = NoteType.ARCHIVED;
+        isArchivedNotes = true;
         archivedNotesDisposable = Observable.create(emitter -> {
                     // Simulate data generation or retrieval
                     listArchivedNotes = repositoryInterface.getArchivedNotes();
@@ -116,27 +101,6 @@ public class NoteViewModel extends AndroidViewModel {
                 );
     }
 
-    public void getFavoritesNotes() {
-        noteType = NoteType.FAVORITE;
-        favoritesNotesDisposable = Observable.create(emitter -> {
-                    // Simulate data generation or retrieval
-                    listFavoritesNotes = repositoryInterface.getFavoritesNotes();
-                    // Emit the items to the subscribers
-                    emitter.onNext(listFavoritesNotes);
-
-                    // Complete the observable (optional)
-                    emitter.onComplete();
-                })
-                .subscribeOn(Schedulers.io())  // Specify the background thread for data generation
-                .observeOn(AndroidSchedulers.mainThread())  // Specify the main thread for handling results
-                .subscribe(
-                        items ->
-                                _favoritesNotes.setValue(listFavoritesNotes),
-                        throwable ->
-                                Log.e(TAG, "Received items Error: " + throwable.getMessage())
-                );
-    }
-
     public void saveNote(Note note) {
         repositoryInterface.insertNote(note);
     }
@@ -147,16 +111,10 @@ public class NoteViewModel extends AndroidViewModel {
                 .observeOn(AndroidSchedulers.mainThread())
                 .subscribe(updatedRows -> {
                             if (updatedRows > 0) {
-                                switch (noteType) {
-                                    case ALL:
-                                        getAllNotes();
-                                        break;
-                                    case ARCHIVED:
-                                        getArchivedNotes();
-                                        break;
-                                    case FAVORITE:
-                                        getFavoritesNotes();
-                                        break;
+                                if (isArchivedNotes) {
+                                    getArchivedNotes();
+                                } else {
+                                    getAllNotes();
                                 }
                             } else {
                                 Log.w(TAG, "Failed to update note status");
@@ -174,16 +132,10 @@ public class NoteViewModel extends AndroidViewModel {
                 .subscribe(
                         deletedRows -> {
                             if (deletedRows > 0) {
-                                switch (noteType) {
-                                    case ALL:
-                                        getAllNotes();
-                                        break;
-                                    case ARCHIVED:
-                                        getArchivedNotes();
-                                        break;
-                                    case FAVORITE:
-                                        getFavoritesNotes();
-                                        break;
+                                if (isArchivedNotes) {
+                                    getArchivedNotes();
+                                } else {
+                                    getAllNotes();
                                 }
                             } else {
                                 Log.w(TAG, "Failed to delete note status");
@@ -221,137 +173,13 @@ public class NoteViewModel extends AndroidViewModel {
         super.onCleared();
         disposeDisposable(notesDisposable);
         disposeDisposable(archivedNotesDisposable);
-        disposeDisposable(favoritesNotesDisposable);
         disposeDisposable(updateNotesDisposable);
         disposeDisposable(deleteNotesDisposable);
-        disposeDisposable(passwordsDisposable);
     }
 
     private void disposeDisposable(Disposable disposable) {
         if (disposable != null && !disposable.isDisposed()) {
             disposable.dispose();
         }
-    }
-
-    public void savePasswordAndHint(String password, String hint) {
-        repositoryInterface.savePasswordAndHint(password, hint);
-    }
-
-    public Pair<String, String> getPasswordAndHint() {
-        return repositoryInterface.getPasswordAndHint();
-    }
-
-    public void savePassword(Passwords password) {
-        repositoryInterface.savePassword(password);
-    }
-
-    public void getAllPasswords() {
-        passwordsDisposable = Observable.create(emitter -> {
-                    _passwords = repositoryInterface.getAllPasswords();
-
-                    emitter.onNext(_passwords);
-                    emitter.onComplete();
-                })
-                .subscribeOn(Schedulers.io())
-                .observeOn(AndroidSchedulers.mainThread())
-                .subscribe(
-                        items ->
-                                passwords.setValue(_passwords),
-                        throwable ->
-                                Log.e(TAG, "Received items Error: " + throwable.getMessage())
-                );
-    }
-
-    public LiveData<List<Passwords>> getPasswords() {
-        return passwords;
-    }
-
-    public void updatePassword(Passwords password) {
-        updateNotesDisposable = repositoryInterface.updatePassword(password)
-                .subscribeOn(Schedulers.io())
-                .observeOn(AndroidSchedulers.mainThread())
-                .subscribe(updatedRows -> {
-                            if (updatedRows > 0) {
-                                getAllPasswords();
-                            } else {
-                                Log.w(TAG, "Failed to update password status");
-                            }
-                        },
-                        throwable ->
-                                Log.e(TAG, "Error update password status", throwable)
-                );
-    }
-
-    public void deletePassword(int passwordID) {
-        updateNotesDisposable = repositoryInterface.deletePassword(passwordID)
-                .subscribeOn(Schedulers.io())
-                .observeOn(AndroidSchedulers.mainThread())
-                .subscribe(updatedRows -> {
-                            if (updatedRows > 0) {
-                                getAllPasswords();
-                            } else {
-                                Log.w(TAG, "Failed to delete password status");
-                            }
-                        },
-                        throwable ->
-                                Log.e(TAG, "Error delete password status", throwable)
-                );
-    }
-
-    public boolean showPasswordScreen() {
-        PasswordsTime passwordsTime = repositoryInterface.getPasswordsTime();
-        boolean showPassword = false;
-
-        switch (passwordsTime) {
-            case ONCE_PER_APP:
-                if (willShowPassword) {
-                    showPassword = true;
-                    willShowPassword = false;
-                }
-                break;
-            case EVERY_TIME_OPEN_SCREEN:
-                showPassword = true;
-                willShowPassword = true;
-                break;
-            case EVERY_5_MINUTES:
-                showPassword = checkTimeDifference(5);
-                willShowPassword = showPassword;
-                break;
-            case EVERY_10_MINUTES:
-                showPassword = checkTimeDifference(10);
-                willShowPassword = showPassword;
-                break;
-            case CUSTOM_TIME:
-                int time = getTimeToOpenPasswordsScreen();
-                showPassword = checkTimeDifference(time);
-                willShowPassword = showPassword;
-                break;
-        }
-
-        return showPassword;
-    }
-
-    private long getLastTimePasswordsScreenOpened() {
-        return repositoryInterface.getLastTimePasswordsScreenOpened();
-    }
-
-    private int getTimeToOpenPasswordsScreen() {
-        return repositoryInterface.getTimeToOpenPasswordsScreen();
-    }
-
-    public void saveTimeToOpenPasswordsScreen(int timeInMinutes) {
-        repositoryInterface.saveTimeToOpenPasswordsScreen(timeInMinutes);
-    }
-
-    private boolean checkTimeDifference(int intervalInMinutes) {
-        long lastTimeInMillis = getLastTimePasswordsScreenOpened();
-        long currentTime = System.currentTimeMillis();
-        long intervalInMillis = Utils.convertMinutesToMilliseconds(intervalInMinutes);
-        return (currentTime - lastTimeInMillis >= intervalInMillis);
-    }
-
-    public void saveLastTimePasswordsScreenOpened() {
-        long currentTime = System.currentTimeMillis();
-        repositoryInterface.saveLastTimePasswordsScreenOpened(currentTime);
     }
 }

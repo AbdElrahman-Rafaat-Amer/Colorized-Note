@@ -12,7 +12,6 @@ import androidx.recyclerview.widget.RecyclerView;
 
 import com.abdelrahman.rafaat.notesapp.R;
 import com.abdelrahman.rafaat.notesapp.databinding.CustomRowNoteBinding;
-import com.abdelrahman.rafaat.notesapp.interfaces.OnNotesClickListener;
 import com.abdelrahman.rafaat.notesapp.model.Note;
 
 import java.util.ArrayList;
@@ -76,14 +75,9 @@ public class NotesAdapter extends RecyclerView.Adapter<NotesAdapter.ViewHolder> 
             }
             if (currentNote.isPinned()) {
                 binding.pinnedNoteImageView.setVisibility(View.VISIBLE);
-            } else{
+            } else
                 binding.pinnedNoteImageView.setVisibility(View.GONE);
-            }
-            if (currentNote.isFavorite()) {
-                binding.favoritesImageView.setImageResource(R.drawable.ic_favorite);
-            } else{
-                binding.favoritesImageView.setImageResource(R.drawable.ic_add_favorite);
-            }
+
             if (currentNote.getColor() != -1) {
                 binding.getRoot().setCardBackgroundColor(currentNote.getColor());
             } else {
@@ -91,7 +85,6 @@ public class NotesAdapter extends RecyclerView.Adapter<NotesAdapter.ViewHolder> 
                 binding.getRoot().setCardBackgroundColor(color);
             }
 
-            binding.favoritesImageView.setOnClickListener(v -> onClickListener.onFavoriteButtonClickListener(currentNote, getAdapterPosition()));
             binding.getRoot().setOnClickListener(view -> onClickListener.onNoteClickListener(currentNote));
         }
 

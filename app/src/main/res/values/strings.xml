@@ -17,7 +17,6 @@
     <string name="empty_search">File not found. Try searching again.</string>
     <string name="empty_notes">Create your first note !</string>
     <string name="not_archived_notes">No archived notes founded</string>
-    <string name="not_favorites_notes">No favorites notes founded</string>
     <string name="welcome">Welcome</string>
     <string name="discard">Discard</string>
     <string name="no_pinnedNotes">No pinned notes. Pin one and try again.</string>
@@ -33,8 +32,8 @@
     <string name="splash_desc">Write what you want.....</string>
     <string name="no_notes">There is no note exist</string>
     <string name="locked_note">This note is locked</string>
-    <string name="password_hint_star">****</string>
-    <string name="wrong_password">Wrong Password</string>
+    <string name="password_hint">****</string>
+    <string name="wrong_password">wrong password</string>
     <string name="enter_password">Enter password for your note…</string>
     <string name="cancel">Cancel</string>
     <string name="remove">Remove</string>
@@ -67,7 +66,6 @@
     <string name="sharing_note" translatable="false">%1$s: %2$s\n\n\n%3$s: %4$s</string>
     <string name="body">body</string>
     <string name="all_notes">All Notes</string>
-    <string name="main">Main</string>
     <string name="select_one_image_at_least">Select one image at least</string>
 
 
@@ -123,7 +121,7 @@
     <string name="contact_us">Contact us</string>
     <string name="our_apps">Our Apps</string>
     <string name="get_in_touch">Get in Touch</string>
-    <!--    <string name="get_in_touch_desc">if u have any inquires get in touch with us.\nWe\'ll be happy to help you.</string>-->
+<!--    <string name="get_in_touch_desc">if u have any inquires get in touch with us.\nWe\'ll be happy to help you.</string>-->
     <string name="get_in_touch_desc">if u have any inquiries get in touch with us.\nWe\'ll be happy to help you.</string>
     <string name="social_media">Social Media</string>
 
@@ -138,23 +136,6 @@
     <string name="linkedin_link" translatable="false">https://www.linkedin.com/in/abdelrahman-raafat-anwer-amer/</string>
     <string name="medium_link" translatable="false">https://medium.com/@abdelrahman.raafaat</string>
     <string name="google_play_link" translatable="false">https://play.google.com/store/apps/developer?id=Abdelrahman+Rafaat</string>
-    <string name="favorites">Favorites</string>
-    <string name="favorite">Favorite</string>
-    <string name="passwords">Passwords</string>
-    <string name="create_password">Create a password\nto secure your passwords</string>
-    <string name="enter_your_password">Enter your password</string>
-    <string name="confirm_your_password">Confirm your password</string>
-    <string name="password_hint">Password Hint</string>
-    <string name="create">Create</string>
-    <string name="filed_required">This field can\'t be empty!</string>
-    <string name="password_error_message">Password mustn\'t less than 6 chars</string>
-    <string name="confirm_password_error">Confirm password must be the same password</string>
-    <string name="hint_password_warning">Remember: adding a hint to your password can save you from future headaches!</string>
-    <string name="hint_password_empty_confirm">Please confirm: intentionally leaving the password hint empty?</string>
-    <string name="your_password_hint_is">Your password hint is</string>
-    <string name="email_username">Email / Username</string>
-    <string name="password">Password</string>
-    <string name="website_name">Website Name</string>
-    <string name="add_password">Add Password</string>
-    <string name="empty_password">You didn\'t add any passwords yet.</string>
+
+
 </resources>

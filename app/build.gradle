@@ -1,17 +1,18 @@
 plugins {
-    alias libs.plugins.android.application
-    alias libs.plugins.navigation.safeargs
-    alias libs.plugins.google.gms.google.services
-    alias libs.plugins.google.firebase.crashlytics
+    id 'com.android.application'
+    id 'androidx.navigation.safeargs'
+    id 'org.jetbrains.kotlin.android'
+    id 'com.google.gms.google-services'
+    id 'com.google.firebase.crashlytics'
 }
 
 android {
-    compileSdk 37
+    compileSdk 35
 
     defaultConfig {
         applicationId "com.abdelrahman.rafaat.notesapp"
         minSdk 26
-        targetSdk 37
+        targetSdk 35
         versionCode 8
         versionName "1.1.8"
 
@@ -39,64 +40,68 @@ android {
         viewBinding true
     }
     namespace 'com.abdelrahman.rafaat.notesapp'
+    kotlinOptions {
+        jvmTarget = '11'
+    }
+
 }
 
 dependencies {
 
-    implementation libs.appcompat
-    implementation libs.material
-    implementation libs.constraintlayout
-    implementation libs.preference.ktx
-    testImplementation libs.junit
-    androidTestImplementation libs.ext.junit
-    androidTestImplementation libs.espresso.core
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'com.google.android.material:material:1.12.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.2.0'
+    implementation 'androidx.preference:preference-ktx:1.2.1'
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.2.1'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.6.1'
 
     //Room
-    implementation libs.room.runtime
-    annotationProcessor libs.room.compiler
-    implementation libs.room.rxjava3
+    def room_version = "2.6.1"
+    implementation "androidx.room:room-runtime:$room_version"
+    annotationProcessor "androidx.room:room-compiler:$room_version"
+    implementation "androidx.room:room-rxjava3:$room_version"
 
 
     //ViewModel
-    implementation libs.lifecycle.extensions1
+    implementation 'androidx.lifecycle:lifecycle-extensions:2.2.0'
 
     //lottie
-    implementation libs.lottie
+    implementation "com.airbnb.android:lottie:6.1.0"
 
     //Navigation Graph
-    implementation libs.navigation.fragment.ktx
-    implementation libs.navigation.ui.ktx
+    def nav_version = "2.8.5"
+    implementation "androidx.navigation:navigation-fragment-ktx:$nav_version"
+    implementation "androidx.navigation:navigation-ui-ktx:$nav_version"
 
     //Passcode
-    implementation libs.pinview
+    implementation 'io.github.chaosleung:pinview:1.4.4'
 
     //toolTip
-    implementation libs.material.tap.target.prompt
+    implementation 'uk.co.samuelwall:material-tap-target-prompt:3.3.2'
 
     //AdMob
-    implementation libs.play.services.ads
+    implementation 'com.google.android.gms:play-services-ads:23.6.0'
 
     //facebook Ads
-    implementation libs.audience.network.sdk
+    implementation 'com.facebook.android:audience-network-sdk:6.13.7'
 
     //In-App Update Library
-    implementation libs.app.update
-    implementation libs.app.update.ktx
+    implementation 'com.google.android.play:app-update:2.1.0'
+    implementation 'com.google.android.play:app-update-ktx:2.1.0'
 
     //androidx preference
-    implementation libs.preference.ktx
+    implementation 'androidx.preference:preference-ktx:1.2.1'
 
     //Firebase
-    implementation platform(libs.firebase.bom)
-    implementation libs.firebase.analytics
-    implementation libs.firebase.crashlytics
+    implementation platform('com.google.firebase:firebase-bom:33.8.0')
+    implementation 'com.google.firebase:firebase-analytics'
+    implementation 'com.google.firebase:firebase-crashlytics'
 
-    implementation libs.biometric
+    implementation "androidx.biometric:biometric:1.1.0"
 
     //RxJava3
-    implementation libs.rxandroid
-    implementation libs.rxjava
+    implementation 'io.reactivex.rxjava3:rxandroid:3.0.2'
+    implementation 'io.reactivex.rxjava3:rxjava:3.1.5'
 
-    //Flexible layout
-    implementation (libs.flexbox)
 }
