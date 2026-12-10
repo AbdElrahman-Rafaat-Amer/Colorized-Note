@@ -1,0 +1,26 @@
+
+name: Android Release Build
+
+on:
+  push:
+    branches:
+      - Master
+
+  pull_request:
+    branches:
+      - Master
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build Colorized-Note
+
+    uses: AbdElrahman-Rafaat-Amer/android-build-pipeline/.github/workflows/android-build.yml@main
+
+    with:
+      project-directory: "."
+      java-version: "17"
