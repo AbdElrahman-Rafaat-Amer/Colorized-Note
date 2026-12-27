@@ -23,6 +23,37 @@
         tools:layout="@layout/fragment_home" />
 
     <fragment
+        android:id="@+id/favorites_fragment"
+        android:name="com.abdelrahman.rafaat.notesapp.ui.view.fragments.FavoritesFragment"
+        android:label="favorites fragment"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/lock_my_passwords_fragment"
+        android:name="com.abdelrahman.rafaat.notesapp.ui.view.fragments.LockMyPasswordsFragment"
+        android:label="lock my passwords fragment"
+        tools:layout="@layout/fragment_lock_my_passwords" />
+
+    <fragment
+        android:id="@+id/unlock_my_passwords_fragment"
+        android:name="com.abdelrahman.rafaat.notesapp.ui.view.fragments.UnLockMyPasswordsFragment"
+        android:label="unlock my passwords fragment"
+        tools:layout="@layout/fragment_un_lock_my_passwords" />
+
+
+    <fragment
+        android:id="@+id/passwords_fragment"
+        android:name="com.abdelrahman.rafaat.notesapp.ui.view.fragments.PasswordsFragment"
+        android:label="passwords fragment"
+        tools:layout="@layout/fragment_passwords" />
+
+    <fragment
+        android:id="@+id/add_passwords_fragment"
+        android:name="com.abdelrahman.rafaat.notesapp.ui.view.fragments.AddPasswordsFragment"
+        android:label="add passwords fragment"
+        tools:layout="@layout/fragment_add_passwords" />
+
+    <fragment
         android:id="@+id/add_note_fragment"
         android:name="com.abdelrahman.rafaat.notesapp.ui.view.fragments.AddNoteFragment"
         android:label="add note fragment"
